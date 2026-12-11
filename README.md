@@ -14,6 +14,12 @@
 
 ![用合成材料演示逐段对照](assets/workspace.png)
 
+## English overview
+
+TechPaper is an offline Windows workspace for reviewing papers, slides and scanned pages. It extracts text and runs OCR locally, exports an HTML review report with highlighted passages, and lets you review DOCX edits one paragraph at a time before saving a separate copy. The original is preserved. Optional local model suggestions are not required for report export.
+
+Writing signals are low-confidence cues, not proof of authorship. The local text match checks your own TXT collection, not a remote literature database. [Windows preview builds](https://github.com/Zeruik/TechPaper/releases) · [Validation notes](docs/VALIDATION.md)
+
 ## 安装和使用
 
 1. 在 Windows 10/11 x64 运行 TechPaper-Setup-0.9.0-preview.31.exe。阅读并同意条款，选择目录，按需勾选桌面快捷方式。安装范围为当前用户。安装器未作商业代码签名。可用 Get-FileHash 对照发行页 SHA256SUMS.txt。
